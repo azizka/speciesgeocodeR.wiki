@@ -1,4 +1,4 @@
-SpeciesgeocodeR can use different input formats. See the [Point to Area Classification page ](https://github.com/azizka/speciesgeocodeR/wiki/Point-to-Area-Classification) on how to run an analysis and additional options.
+SpeciesgeocodeR can use different input formats. See the [Point to Area Classification page ](https://github.com/azizka/speciesgeocodeR/wiki/Point-to-Area-Classification) on how to run an analysis and for additional options.
   
 ###1. Occurrences as `data.frame`, areas as `spatialPolygons`  
 The data.frame of species occurrences needs three columns named "identifier" (species name, each line one occurrence), "XCOOR" (decimal longitude) and "YCOOR" (decimal latitude). Each row is one occurrence. For the area input you need to indicate the column with the names of single polygons by the `areanames` argument. Find the respective column using the `head` function.
