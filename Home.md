@@ -6,13 +6,17 @@ maps [@becker2013], maptools [@bivand2013b], raster [@hijmans2014], rgeos [@biva
   
 ##Features of the package
 
-  * automated cleaning of geographic data sets
-  * classification of point occurrences to geographic areas for large datasets
-  * inclusion of multiple elevation thresholds and a minimum occurrence threshold into the classification
-  * output as nexus and BioGeoBEARS format
-  * summary statistics and -maps
-  * easy-to-use wrapper function
-  * coexistence matrix calculation
-  * species richness maps
-  * batch calculation of species ranges and range sizes
+  *[Automated Cleaning of Geographic Data](https://github.com/azizka/speciesgeocodeR/wiki/Automated-Cleaning-of-Geographic-Data)
+  * [Classification of Point Occurrences to Geographic Areas](https://github.com/azizka/speciesgeocodeR/wiki/Point-to-Area-Classification) for [Large Datasets](https://github.com/azizka/speciesgeocodeR/wiki/Handling-Large-Datasets)
+  * Inclusion of [multiple elevation thresholds and a minimum occurrence threshold](https://github.com/azizka/speciesgeocodeR/wiki/Point-to-Area-Classification)
+  * [Output as nexus or in the right format for BioGeoBEARS, BayArea and DES](https://github.com/azizka/speciesgeocodeR/wiki/Outputs-%28Stats,-Maps,-Nexus,-BioGeoBEARS,-BayArea,-DES%29)
+  * [Summary statistics and -maps](https://github.com/azizka/speciesgeocodeR/wiki/Outputs-%28Stats,-Maps,-Nexus,-BioGeoBEARS,-BayArea,-DES%29)
+  * [Easy-to-use wrapper function](https://github.com/azizka/speciesgeocodeR/wiki/Point-to-Area-Classification)
+  * [Coexistence matrix calculation](https://github.com/azizka/speciesgeocodeR/wiki/Point-to-Area-Classification)
+  * [Species Richness Maps](https://github.com/azizka/speciesgeocodeR/wiki/Species-Richness-Maps)
+  * [Batch calculation of species ranges and range sizes](https://github.com/azizka/speciesgeocodeR/wiki/Species-Range-Sizes)
 
+
+##Citation
+
+##References
