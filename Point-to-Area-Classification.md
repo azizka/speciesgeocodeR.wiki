@@ -1,4 +1,30 @@
 ##Standard analysis
+The `SpGeoCod` function classifies all occurrences to the respective areas and calculates summary statistics. For larger data sets this might take a moment. The results can be explored with `summary` or `plot`.
+
+```{r, warning = F, fig.width = 7, fig.height = 6}
+outp <- SpGeoCod(lemurs, mdg_biomes, areanames = "name")
+
+summary(outp)
+plot(outp, mar = c(8,4,4,4))
+```
+  
+The `plot` function can visualize multiple results, depending on the `plottype` argument, including species number per area, occurrences per species per area, occurrences per area per species or maps for each species and each area. See `?plot.spgeoOUT` for details. For example species occurrences per polygon:
+```{r, warning = F, fig.width = 7, fig.height = 8}
+par(mfrow = c(2,2), mar = c(8,4,4,4))
+plot(outp, plottype = "polygons")
+````
+
+Or a map of occurrences per polygon:
+```{r, warning = F, fig.width = 7, fig.height = 7}
+par(mfrow = c(2,2), mar = c(8,4,4,4))
+plot(outp, plottype = "mappolygons")
+````
+
+###SpeciesGeoCoder
+The `SpeciesGeoCoder` function provides a wrapper to run an entire classification from text input to the standard output files in the working directory with one line of code.
+```{r, warning = F, eval = F}
+SpeciesGeoCoder(lemurs, mdg_biomes, areanames = "name")
+````
 
 ##Minimum Occurrence Thresholds
 For widespread species, or if the data quality is questionable, it can be of interest to set a minimum number of occurrences that a species needs to be counted as present in a given area. The `occ.thresh` argument allows you to set a minimum percentage of occurrences. For example, we can code lemur species as present in a biome only if at least 10 percent of the occurrences of this species occur in the given biome:
