@@ -33,7 +33,7 @@ title("Occurrences")
 ```
   
 ##Species richness from ranges
-Richness estimates based on range polygons instead of point occurrences can give more adequate estimate of species richness, if occurrence data are scarce. The RangeRichness function can be used to calculate species richness based on range polygons. Here, we will use the polygons calculated from the point occurrences of the previous example.
+Richness estimates based on range polygons instead of point occurrences can give more adequate estimate of species richness, if occurrence data are scarce. The `RangeRichness` function can be used to calculate species richness based on range polygons. Here, we will use the polygons calculated from the point occurrences of the previous example.
 ```{r, warning = F, fig.width = 5, fig.height = 5}
 
 bb <- RangeRichness(shp, limits = c(42, 52, -27, -10), reso = 30)
