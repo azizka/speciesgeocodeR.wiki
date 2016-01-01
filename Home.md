@@ -6,7 +6,7 @@ maps [@becker2013], maptools [@bivand2013b], raster [@hijmans2014], rgeos [@biva
   
 ##Features of the package
 
-  *[Automated Cleaning of Geographic Data](https://github.com/azizka/speciesgeocodeR/wiki/Automated-Cleaning-of-Geographic-Data)
+  * [Automated Cleaning of Geographic Data](https://github.com/azizka/speciesgeocodeR/wiki/Automated-Cleaning-of-Geographic-Data)
   * [Classification of Point Occurrences to Geographic Areas](https://github.com/azizka/speciesgeocodeR/wiki/Point-to-Area-Classification) for [Large Datasets](https://github.com/azizka/speciesgeocodeR/wiki/Handling-Large-Datasets)
   * Inclusion of [multiple elevation thresholds and a minimum occurrence threshold](https://github.com/azizka/speciesgeocodeR/wiki/Point-to-Area-Classification)
   * [Output as nexus or in the right format for BioGeoBEARS, BayArea and DES](https://github.com/azizka/speciesgeocodeR/wiki/Outputs-%28Stats,-Maps,-Nexus,-BioGeoBEARS,-BayArea,-DES%29)
