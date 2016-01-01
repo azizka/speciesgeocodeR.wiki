@@ -16,7 +16,35 @@ maps [@becker2013], maptools [@bivand2013b], raster [@hijmans2014], rgeos [@biva
   * [Species Richness Maps](https://github.com/azizka/speciesgeocodeR/wiki/Species-Richness-Maps)
   * [Batch calculation of species ranges and range sizes](https://github.com/azizka/speciesgeocodeR/wiki/Species-Range-Sizes)
 
-
 ##Citation
+If you use speciesgeocodeR please cite:
+
+Zizka A & Antonelli A (2015) speciesgeocodeR: An R package for linking species occurrences, user-defined regions and phylogenetic trees for biogeography, ecology and evolution. bioRxiv. doi: http://dx.doi.org/10.1101/032755.
+
+Töpel M, Calió MF, Zizka A, Scharn R, Silvestro D, Antonelli A (2014) SpeciesGeoCoder: Fast categorisation of species occurrences for analyses of biodiversity, biogeography, ecology and evolution. bioRxiv. doi: http://dx.doi.org/10.1101/009274.
 
 ##References
+Becker, Richard A, Allan R Wilks, Ray Brownrigg, and Thomas P Minka. 2013. maps: Draw Geographical
+Maps. http://cran.r-project.org/package=maps.
+
+Bivand, Roger S, Edzer Pebesma, and Virgilio Gomez-Rubio. 2013. Applied spatial data analysis with R,
+Second edition. Springer.
+
+Bivand, Roger, and Nicholas Lewin-Koh. 2013. maptools: Tools for reading and handling spatial objects.
+http://cran.r-project.org/package=maptools.
+
+Bivand, Roger, and Colin Rundel. 2014. rgeos: Interface to Geometry Engine - Open Source (GEOS).
+http://cran.r-project.org/package=rgeos.
+
+Crawley, M J. 2012. The R book. John Wiley; Sons.
+
+Hijmans, Robert J. 2014. Raster: Geographic data analysis and modeling. http://cran.r-project.org/package=
+raster.
+
+Olson, D M, E Dinerstein, E D Wikramanayake, N.l D Burgess, G V N Powell, E C Underwood, J A D’amico,
+et al. 2001. “Terrestrial Ecoregions of the World: A New Map of Life on Earth.” BioScience 51 (11): 933–38.
+
+Pebesma, E J, and R S Bivand. 2005. Classes and methods for spatial data in R. http://cran.r-project.org/
+doc/Rnews/.
+
+WWF. 2014. “WWF terrestrial ecoregions:” worldwildlife.org/publications/terrestrial-ecoregions-of-the-world.
