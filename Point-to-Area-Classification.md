@@ -46,8 +46,10 @@ outp <- SpGeoCod(lemurs, wwf, areanames = "BIOME")
 #Coexistence Matrix
 You can use `CoExClass` to Calculate a coexistence matrix of species given the areas of interest. The rows indicate which percentage of a species occurrences fall in the same area as the species named in the column.
 ```{r, warning = F, fig.width = 7, fig.height = 7}
-outp <- SpGeoCod(lemurs, mdg_biomes, areanames = "name")
+data(lemurs)
+data(mdg_biomes)
 
+outp <- SpGeoCod(lemurs, mdg_biomes, areanames = "name")
 coex <- CoExClass(outp)
 plot(coex, plottype = "coexistence")
 ```
