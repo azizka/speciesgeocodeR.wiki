@@ -22,7 +22,7 @@ WriteOut(outp, writetype = "nexus")
 ```
 
 ##BioGeoBEARS
-The species area classification can be written out in the format of the geography input for a BioGeoBEARS analysis. Alternatively the Spgc2BioGeoBEARS function returns a R object in the BioGeoBEARS input format from an spgeoOUT object.
+The species area classification can be written out in the format of the geography input for a BioGeoBEARS analysis. Alternatively the `Spgc2BioGeoBEARS` function returns a R object in the BioGeoBEARS input format from an spgeoOUT object.
 
 ```{r, warning = F, fig.width = 7, fig.height = 6}
 WriteOut(outp, writetype = "BioGeoBEARS")
