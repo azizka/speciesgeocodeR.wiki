@@ -3,7 +3,7 @@ The `SpGeoCod` function classifies all occurrences to the respective areas and c
 
 ```{r, warning = F, fig.width = 7, fig.height = 6}
 
-outp <- SpGeoCod(input_point_coordinates.txt, "input_polygon_points.txt")
+outp <- SpGeoCod("input_point_coordinates.txt", "input_polygon_points.txt")
 
 summary(outp)
 plot(outp, mar = c(8,4,4,4))
