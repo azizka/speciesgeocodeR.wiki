@@ -2,7 +2,8 @@
 The `SpGeoCod` function classifies all occurrences to the respective areas and calculates summary statistics. For larger data sets this might take a moment. The results can be explored with `summary` or `plot`.
 
 ```{r, warning = F, fig.width = 7, fig.height = 6}
-outp <- SpGeoCod(lemurs, mdg_biomes, areanames = "name")
+
+outp <- SpGeoCod(input_point_coordinates.txt, "input_polygon_points.txt")
 
 summary(outp)
 plot(outp, mar = c(8,4,4,4))
