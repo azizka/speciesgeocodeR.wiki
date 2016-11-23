@@ -26,9 +26,7 @@ maps [@becker2013], maptools [@bivand2013b], raster [@hijmans2014], rgeos [@biva
 ##Citation
 If you use speciesgeocodeR please cite:
 
-Zizka A & Antonelli A (2015) speciesgeocodeR: An R package for linking species occurrences, user-defined regions and phylogenetic trees for biogeography, ecology and evolution. bioRxiv. doi: http://dx.doi.org/10.1101/032755.
-
-Töpel M, Calió MF, Zizka A, Scharn R, Silvestro D, Antonelli A (2014) SpeciesGeoCoder: Fast categorisation of species occurrences for analyses of biodiversity, biogeography, ecology and evolution. bioRxiv. doi: http://dx.doi.org/10.1101/009274.
+Zizka A & Antonelli A (2015) speciesgeocodeR: An R package for linking species occurrences, user-defined regions and phylogenetic trees for biogeography, ecology and evolution.
 
 ##References
 Becker, Richard A, Allan R Wilks, Ray Brownrigg, and Thomas P Minka. 2013. maps: Draw Geographical
