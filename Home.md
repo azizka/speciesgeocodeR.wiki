@@ -1,3 +1,4 @@
+#speciesgeocodeR v2.0 1
 SpeciesgeocodeR is an R-package for the preparation for geographic point occurrence data in biogeographic analyses. A major focus is on securing data quality and providing ready to use output for biogeographic software. The main functions include:
 
 * Automated coordinate cleaning
