@@ -15,7 +15,7 @@ The package uses an example data set of Lemur distributions from the Global Biod
 ##Citation
 If you use speciesgeocodeR please cite:
 
-[Töpel M, Calió MF, Zizka A, Scharn R, Silvestro D, Antonelli A (2016) SpeciesGeoCoder: Fast Categorisation of Species Occurrences for Analyses of Biodiversity, Biogeography, Ecology and Evolution. Systematic Biology]( https://doi.org/10.1093/sysbio/syw064).
+[Töpel M, Zizka A, Calió MF, Scharn R, Silvestro D, Antonelli A (2016) SpeciesGeoCoder: Fast Categorisation of Species Occurrences for Analyses of Biodiversity, Biogeography, Ecology and Evolution. Systematic Biology]( https://doi.org/10.1093/sysbio/syw064).
 
 or
 
