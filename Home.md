@@ -9,8 +9,8 @@ An R-package for the preparation for geographic point occurrence data in biogeog
 
 You can find short instructions for the major functionalities in the Readme, and more detailed information and tutorials on the wiki pages. Detailed documentation for individual functions is available via `?` (e.g. `?CleanCoordinates`). For comments, questions and bug reports, please use the issues section or speciesgeocodeR@googlegroups.
 
-The package uses an example data set of Lemur distributions from the Global Biodiversity Information Facility (www.gbif.org). There is also a python version of SpeciesgeocodeR [@topel2014] for some functionality of the package. SpeciesgeocodeR is mainly based on functions of the
-ggplot2, raster (hijmans2014), rgdal, rgeos [@bivand2014] and sp [@pebesma2005; @bivand2013] packages.
+The package uses an example data set of Lemur distributions from the Global Biodiversity Information Facility (www.gbif.org). There is also a python version of SpeciesgeocodeR for some functionality of the package. SpeciesgeocodeR is mainly based on functions of the
+[ggplot2](https://cran.r-project.org/web/packages/ggplot2/index.html), [raster](https://cran.r-project.org/web/packages/raster/index.html), [rgdal](https://cran.r-project.org/web/packages/rgdal/index.html), [rgeos](https://cran.r-project.org/web/packages/rgeos/index.html) and [sp](https://cran.r-project.org/web/packages/sp/index.html) packages.
 
 ##Citation
 If you use speciesgeocodeR please cite:
@@ -20,18 +20,3 @@ If you use speciesgeocodeR please cite:
 or
 
 Zizka A & Antonelli A (2015) speciesgeocodeR: An R package for linking species occurrences, user-defined regions and phylogenetic trees for biogeography, ecology and evolution.
-
-##References
-Bivand R, Keitt T and Barry Rowlingson (2016). rgdal: Bindings for the Geospatial Data Abstraction Library. R package version 1.2-5. https://CRAN.R-project.org/package=rgdal.
-
-Bivand, R, Edzer Pebesma, and Virgilio Gomez-Rubio. 2013. Applied spatial data analysis with R,
-Second edition. Springer.
-
-Bivand, R, and Colin Rundel. 2014. rgeos: Interface to Geometry Engine - Open Source (GEOS).
-http://cran.r-project.org/package=rgeos.
-
-Hijmans, Robert J. 2014. Raster: Geographic data analysis and modeling. http://cran.r-project.org/package=
-raster.
-
-Pebesma, E J, and R S Bivand. 2005. Classes and methods for spatial data in R. http://cran.r-project.org/
-doc/Rnews/.
