@@ -19,4 +19,4 @@ If you use speciesgeocodeR please cite:
 
 or
 
-Zizka A & Antonelli A (2015) speciesgeocodeR: An R package for linking species occurrences, user-defined regions and phylogenetic trees for biogeography, ecology and evolution.
+[Zizka A & Antonelli A (2015) speciesgeocodeR: An R package for linking species occurrences, user-defined regions and phylogenetic trees for biogeography, ecology and evolution.](http://biorxiv.org/content/early/2015/11/24/032755)
