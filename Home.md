@@ -7,8 +7,8 @@ SpeciesgeocodeR is an R-package for the preparation for geographic point occurre
 * [Range size calculations](https://github.com/azizka/speciesgeocodeR/wiki/4.-Calculate-and-visualize-species-ranges)
 * [Input preparation for the DES model in PyRate](https://github.com/azizka/speciesgeocodeR/wiki/5.-Preparing-input-data-for-the-DES-model)
 
-Short instructions are given below, see the wiki pages for more information and detailed tutorials. For comments, questions and bug reports, please use speciesgeocodeRatgooglegroups
-This tutorial provides instructions for the major functionality of the package using an example data set of Lemur distributions from the Global Biodiversity Information Facility (www.gbif.org). There is a detailed description of each function available with `?` plus function name (e.g. `?GeoClean`). If you have no experience with R you might want to have a look at Crawley [-@crawley2012]. Alternatively you can use the python version of SpeciesgeocodeR [@topel2014] for some functionality of the package. SpeciesgeocodeR is mainly based on functions of the
+Short instructions are given below, see the wiki pages for more information and detailed tutorials. For comments, questions and bug reports, please use speciesgeocodeR@googlegroups
+This tutorial provides instructions for the major functionality of the package using an example data set of Lemur distributions from the Global Biodiversity Information Facility (www.gbif.org). There is a detailed description of each function available with `?` plus function name (e.g. `?CleanCoordinates`). If you have no experience with R you might want to have a look at Crawley [-@crawley2012]. Alternatively you can use the python version of SpeciesgeocodeR [@topel2014] for some functionality of the package. SpeciesgeocodeR is mainly based on functions of the
 maps [@becker2013], maptools [@bivand2013b], raster [@hijmans2014], rgeos [@bivand2014] and sp [@pebesma2005; @bivand2013] packages. Please ask questions questions and report bugs to speciesgeocodeR@googlegroups.  
 
 ##Citation
