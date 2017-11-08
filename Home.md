@@ -1,6 +1,6 @@
-#speciesgeocodeR v2.0 1
-An R-package for the preparation for geographic point occurrence data in biogeographic analyses. A major focus is on securing data quality and providing ready to use output for biogeographic software. The main functions include:
+# speciesgeocodeR v2.0-8
 
+An R-package for the preparation for geographic point occurrence data in biogeographic analyses. A major focus is on securing data quality and providing ready to use output for biogeographic software. The main functions include:
 
 * [Point-in-polygon classification](https://github.com/azizka/speciesgeocodeR/wiki/1.-Point-to-polygon-classification-for-historical-biogeography)
 * [Species richness maps](https://github.com/azizka/speciesgeocodeR/wiki/2.-Species-Richness-Maps)
