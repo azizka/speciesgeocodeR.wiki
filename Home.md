@@ -5,7 +5,8 @@ An R-package for the preparation for geographic point occurrence data in biogeog
 * [Point-in-polygon classification](https://github.com/azizka/speciesgeocodeR/wiki/1.-Point-to-polygon-classification-for-historical-biogeography)
 * [Species richness maps](https://github.com/azizka/speciesgeocodeR/wiki/2.-Species-Richness-Maps)
 * [Range size calculations](https://github.com/azizka/speciesgeocodeR/wiki/3.-Calculate-and-visualize-species-ranges)
-* [Input preparation for the DES model in PyRate](https://github.com/azizka/speciesgeocodeR/wiki/4.-Preparing-input-data-for-the-DES-model)
+* [Automated preliminary conservation assessment](https://github.com/azizka/speciesgeocodeR/wiki/4.-Automated-preliminary-conservation-assessment-(IUCN-criterion-B))
+* [Input preparation for the DES model in PyRate](https://github.com/azizka/speciesgeocodeR/wiki/5.-Preparing-input-data-for-the-DES-model)
 
 You can find short instructions for the major functionalities in the Readme, and more detailed information and tutorials on the wiki pages. Detailed documentation for individual functions is available via `?` (e.g. `?SpGeoCod`). For comments, questions and bug reports, please use the issues section or speciesgeocodeR@googlegroups.
 
